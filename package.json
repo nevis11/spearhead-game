@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "aptos-wallet-adapter": "^0.4.4",
+    "petra-plugin-wallet-adapter": "^0.4.5"
+  }
+}
